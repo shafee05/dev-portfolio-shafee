@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "name": "Mohammad Shafee",
+    "barTitle": "MOHAMMAD SHAFEE",
+    "terminalUser": "shafee",
+    "domain": "shafee05.vercel.app",
+    "tagline": "Gen AI Engineer & Data Scientist. I design websites.",
+    "github": "shafee05",
+    "storagePrefix": "shafee-portfolio"
+  },
+  "about": {
+    "bio": "Gen AI Engineer and Data Scientist in Hyderabad building LLM pipelines, automation, and websites that hold up in real use. Associate Analyst at Hitachi Digital.",
+    "extra": "Hyderabad, India \u00b7 Built with AI. Made to inspire."
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:md.shafee05s@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/shafee05"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mohammad-shafee05"
+    },
+    {
+      "label": "Website",
+      "url": "https://shafee05.vercel.app"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@_shafee_05_"
+    }
+  ],
+  "work": [
+    {
+      "when": "04/2026 \u2013 present",
+      "title": "Associate Analyst",
+      "org": "Hitachi Digital",
+      "where": "Hyderabad, India",
+      "desc": "Data quality, QA trackers and dashboards for large structured geospatial data; trains and reviews teammates."
+    },
+    {
+      "when": "02/2025 \u2013 07/2025",
+      "title": "Python Engineer Intern, Generative AI",
+      "org": "ADVI Group",
+      "where": "Hyderabad, India",
+      "desc": "Built LLM automation pipelines with Hugging Face and LangChain for structured and unstructured data."
+    }
+  ],
+  "projects": [
+    {
+      "name": "GestureTalk",
+      "tag": "AI \u00b7 Sign Language",
+      "desc": "Real-time sign language translation from a webcam feed to text and speech.",
+      "long": "Seven signs recognised live from a webcam, built with Python, PyTorch and Hugging Face.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Hugging Face"
+      ],
+      "url": "https://github.com/shafee05"
+    },
+    {
+      "name": "TethysShare",
+      "tag": "Web \u00b7 File Sharing",
+      "desc": "File sharing in the browser: pick files, share the link, done. No account, no cloud.",
+      "long": "Peer-to-peer browser file sharing with nearby and direct transfer modes, live on Vercel.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "JavaScript",
+        "WebRTC",
+        "Vercel"
+      ],
+      "url": "https://tethysshare.vercel.app"
+    },
+    {
+      "name": "SHAD0WO5 Deals",
+      "tag": "E-commerce \u00b7 Live",
+      "desc": "An e-commerce deals page: best finds in one place, updated every day.",
+      "long": "Daily deals with Telegram alerts on the SALES N DEALS channel.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Web",
+        "Deals",
+        "Telegram"
+      ],
+      "url": "https://shafee05.github.io/shad0wo5-deals/"
+    },
+    {
+      "name": "Cricket Predictor",
+      "tag": "ML \u00b7 Prediction",
+      "desc": "Cricket performance prediction with LightGBM and decision trees.",
+      "long": "ML prediction models for cricket performance, trained and evaluated in Python.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Python",
+        "LightGBM",
+        "Data Science"
+      ],
+      "url": "https://github.com/shafee05"
+    },
+    {
+      "name": "Personal Habit Tracker",
+      "tag": "Web \u00b7 React",
+      "desc": "A personal habit tracker built with React and TypeScript.",
+      "long": "55 unit tests, all passing in CI.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "React",
+        "TypeScript"
+      ],
+      "url": "https://github.com/shafee05"
+    }
+  ],
+  "talks": []
+}
