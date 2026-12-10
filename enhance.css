@@ -1,0 +1,4 @@
+/* Shafee enhancements */
+#shafee-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(217,106,95,.20),transparent 65%);transform:translate(-50%,-50%);mix-blend-mode:screen}
+#shafee-progress{position:fixed;top:0;left:0;height:3px;z-index:9999;background:linear-gradient(90deg,#7f1d1d,#d96a5f,#f5c542);width:0}
+a,button{transition:transform .18s ease,filter .18s ease}a:hover,button:hover{filter:brightness(1.15)}
